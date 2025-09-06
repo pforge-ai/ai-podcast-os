@@ -1,0 +1,62 @@
+# 这是一个为 AI Podcast OS 项目定制的 .gitignore 文件
+
+# 1. 忽略敏感信息
+# ---
+# 永远不要将包含 API 密钥或其他机密的文件提交到代码库！
+.env
+
+
+# 2. 忽略 Python 虚拟环境
+# ---
+# 虚拟环境是本地的，每个协作者都应该自己创建。
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+
+# 3. 忽略 Python 缓存和字节码文件
+# ---
+# 这些是 Python 解释器在运行时自动生成的文件。
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# 4. 忽略特定于操作系统的文件
+# ---
+.DS_Store
+Thumbs.db
+
+
+# 5. 忽略 IDE 和编辑器配置文件
+# ---
+# 避免将个人编辑器设置提交到公共仓库。
+.vscode/
+.idea/
+*.swp
+
+
+# 6. 忽略 MLflow 本地追踪数据
+# ---
+# 这是 MLflow 在本地生成的实验数据，通常很大且不应纳入版本控制。
+# 协作者应该在自己的环境中运行实验。
+mlruns/
+
+
+# 7. 忽略临时的产出物目录
+# ---
+# 这是 run_podcast.py 在上传到 MLflow 前临时存放文件的目录。
+outputs*/
+
+
+# 8. 忽略测试和覆盖率报告 (为未来扩展预留)
+# ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
