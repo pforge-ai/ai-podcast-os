@@ -30,8 +30,8 @@
 ## 🚀 安装与设置
 克隆仓库
 ```
-git clone <your-repository-url>
-cd podcast_os
+git clone https://github.com/pforge-ai/ai-podcast-os.git
+cd ai-podcast-os
 ```
 创建并激活虚拟环境 (推荐)
 ```
